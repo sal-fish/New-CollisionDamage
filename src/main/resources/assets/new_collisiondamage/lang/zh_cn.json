@@ -1,0 +1,4 @@
+{
+  "effect.new_collisiondamage.collision_damage": "碰撞伤害",
+  "hud.new_collisiondamage.speed": "速度：%s m/s"
+}
